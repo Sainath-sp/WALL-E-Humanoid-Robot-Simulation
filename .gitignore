@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 venv/
 __pycache__/
 *.pyc
@@ -8,3 +9,27 @@ experiments/training_logs/*
 !experiments/training_logs/.gitkeep
 *.mp4
 .DS_Store
+=======
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.env
+.venv/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+MUJOCO_LOG.TXT
+>>>>>>> eb8c7af46fa2a8cd6844910f8463b56816d287de
