@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+mujoco_menagerie/
+src/training/checkpoints/*
+!src/training/checkpoints/.gitkeep
+experiments/training_logs/*
+!experiments/training_logs/.gitkeep
+*.mp4
+.DS_Store
